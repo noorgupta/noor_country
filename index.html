@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Countries</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>🌍 World Countries Data Visualization</h1>
+    <!--Darl Mode Toggle -->
+    <button id="theme-toggle">🌙 Dark Mode</button>
+    <!-- Search Input -->
+    <input
+      type="text"
+      id="search"
+      placeholder="Search for a country..."
+    />
+    <!-- Sorting Buttons -->
+<div class="sort-buttons">
+  <button id="sort-asc">🔼 Sort A-Z</button>
+  <button id="sort-desc">🔽 Sort Z-A</button>
+  <button id="sort-by-capital">Capital</button>
+  <button id="sort-by-language">Languages</button>
+  <button id="sort-by-population">Population</button>
+  <button onclick="showPopulationChart()">Show Population Graph</button>
+</div>
+
+    <!-- Country Count Display -->
+    <h2 id="country-count">Total Countries: 0</h2>
+
+    <!-- Country List Container -->
+    <div id="countries-container"></div>
+  </div>
+
+<div>
+<canvas id="populationChart" width="500px" height="100px" ></canvas>
+</div>
+
+  <!-- Script Files -->
+  <script src="countries_data.js"></script> <!-- Contains countries_data -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!--chart.js-->>
+  <script src="script.js"></script>         <!-- Main logic -->
+</body>
+</html>
